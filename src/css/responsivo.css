@@ -1,0 +1,86 @@
+/* --- AJUSTES RESPONSIVOS (MOBILE) --- */
+
+@media (max-width: 768px) {
+    /* 1. Ajuste de Margens Gerais para não sobrar espaço nas laterais */
+    .container-agendamento, 
+    .card-horarios, 
+    .header-agenda, 
+    .confirmar-agendamento {
+        margin: 10px; /* Reduzi de 25px para 10px */
+        padding: 15px;
+    }
+
+    /* 2. Diminuir o nome do mês (Seu pedido) */
+    #exibicaoMes {
+        font-size: 1.2rem; 
+        text-align: center;
+    }
+
+    /* 3. Ajuste do Cabeçalho (Nav) */
+    .nav-container h1 {
+        font-size: 2rem; /* Título da barbearia menor no celular */
+    }
+
+    .info-group {
+        flex-direction: column; /* Empilha endereço e telefone */
+        gap: 10px;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* 4. CALENDÁRIO: O segredo para não ficar torto */
+    .grade-calendario {
+        margin: 10px 0;
+        gap: 5px; /* Espaço menor entre os dias */
+    }
+
+    #containerDias button {
+        padding: 10px 5px;
+        font-size: 0.9rem;
+        width: 100%;
+        aspect-ratio: 1 / 1; /* Força o botão a ser um quadrado */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* 5. FORMULÁRIO DE CONFIRMAÇÃO: Empilhar campos */
+    .confirmacao {
+        grid-template-columns: 1fr; /* Nome e Telefone um embaixo do outro */
+    }
+
+    .selecao, .btn {
+        grid-column: span 1; /* Ocupa a largura total agora que é 1 coluna */
+    }
+
+    .btn {
+        flex-direction: column; /* Botão confirmar em cima do voltar */
+    }
+
+    #voltar {
+        width: 100%;
+        order: 2; /* Joga o voltar para baixo */
+    }
+
+    #confirmar {
+        width: 100%;
+        order: 1; /* Deixa o confirmar em destaque em cima */
+    }
+
+    /* 6. Horários: manter em 2 colunas mas com menos espaço */
+    #gradeHorarios {
+        gap: 10px;
+    }
+}
+
+/* Ajuste extra para telas muito pequenas (iPhone SE, etc) */
+@media (max-width: 380px) {
+    #containerDias button {
+        font-size: 0.8rem;
+    }
+    
+    .legenda {
+        flex-direction: column;
+        gap: 5px;
+    }
+}

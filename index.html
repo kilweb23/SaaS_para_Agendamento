@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_forward_ios" />
+    <link rel="stylesheet" href="./src/css/estilo.css">
+    <link rel="stylesheet" href="./src/css/responsivo.css">
+    <title>SaaS</title>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <span class="status-badge" id="date-span">Seg a Sab - 08:00 ás 18:30</span>
+
+            <h1 class="logo">BarberBook</h1>
+            <h3>Estilo & Tradição</h3>
+
+            <div class="info-group">
+                <span>Seg-Sáb</span>
+                <p class="nav-link">Profissionais</p>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="title">
+                <h1>Agende seu horario</h1>
+            </div>
+            <div class="container-agendamento">
+                <div class="card-calendario">
+                    <div class="cabecalho-calendario">
+                        <button id="mesAnterior"><span class="material-symbols-outlined">
+                                arrow_forward_ios
+                            </span></button>
+                        <h1 id="exibicaoMes">Abril 2026</h1>
+                        <button id="proximoMes"><span class="material-symbols-outlined">
+                                arrow_forward_ios
+                            </span></button>
+                    </div>
+
+                    <div class="grade-calendario">
+                        <div class="nome-dia">Dom</div>
+                        <div class="nome-dia">Seg</div>
+                        <div class="nome-dia">Ter</div>
+                        <div class="nome-dia">Qua</div>
+                        <div class="nome-dia">Qui</div>
+                        <div class="nome-dia">Sex</div>
+                        <div class="nome-dia">Sáb</div>
+                    </div>
+
+                    <div id="containerDias" class="grade-calendario"></div>
+
+                    <hr>
+                    <div class="legenda">
+                        <span><i class="ponto selecionado"></i> Selecionado</span>
+                        <span><i class="ponto lotado"></i> Lotado</span>
+                        <span><i class="ponto disponivel"></i> Disponível</span>
+                    </div>
+
+                </div>
+            </div>
+
+
+        </section>
+
+        <section>
+            <div class="card-horarios" id="cardHorarios">
+                <h3>Horários</h3>
+                <p id="textoDataSelecionada">Selecione um dia</p>
+                <div class="escolher-data"><img src="./src/img/calendar_today_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+                        alt="">
+                    <p>Escolha uma data <br>no calendario</p>
+                </div>
+                <div class="grade-horarios" id="gradeHorarios"></div>
+            </div>
+        </section>
+
+        <section>
+            <div class="confirmar-agendamento">
+                <div class="titulo">
+                    <h2>Confirmar Agendamneto</h2>
+                </div>
+
+                <div class="confirmacao">
+                    <div class="caixa">
+                        <label for="nome">NOME COMPLETO</label>
+                        <input type="text" placeholder="Seu nome">
+                    </div>
+                    <div class="tel">
+                        <label for="telefone">TELEFONE</label>
+                        <input type="tel" placeholder="(00)00000-0000">
+                    </div>
+
+
+
+                    <div class="selecao">
+                        <label for="servico">Serviços</label>
+                        <select name="servico-title" id="servico">
+                            <option value="Selecione um serviço">Selecione um serviço</option>
+                            <option value="Corte de cabelo - R$45.00">Corte de cabelo - R$45.00</option>
+                            <option value="Barba - R$30.00">Barba - R$30.00</option>
+                            <option value="Corte + Barba - R$65.00">Corte + Barba - R$65.00</option>
+                            <option value="Corte infantil - R$25.00">Corte infantil - R$25.00</option>
+                        </select>
+                    </div>
+
+                    <div class="btn">
+                        <button id="confirmar">Confirmar</button>
+                        <button id="voltar">Voltar</button>
+                    </div>
+
+
+                </div>
+            </div>
+
+        </section>
+
+        <section>
+            <div class="header-agenda">
+                <div class="agendamento">
+                    <h3>Agendamentos</h3>
+                    <span id="agendamento">0</span>
+                </div>
+                <div class="escolhido">
+                    <img src="./src/img/event_busy_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="caledr">
+                    <p>Nenhum agendamento ainda</p>
+                </div>
+                <div class="agendado" id="agenda"></div>
+            </div>
+        </section>
+
+        <footer>
+            <div>
+                <p>BarberBook © 2026 — Sistema de Agendamento</p>
+            </div>
+        </footer>
+    </main>
+    <script src="./src/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,340 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1b1a22;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.header {
+  background-color: #12121b;
+  color: #ffffff;
+  padding: 30px;
+}
+
+.header .status-badge {
+  border: 1px solid #ffffff;
+  padding: 10px;
+  border-radius: 9999px;
+  background-color: #85861f;
+  color: #000000;
+}
+
+.nav-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-container h1 {
+  font-weight: 100;
+  font-size: 3rem;
+  font-style: italic;
+}
+
+.nav-container h3 {
+  color: #d2d451;
+}
+
+.info-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 20px;
+  color: #838282;
+}
+
+.title h1 {
+  color: #ffffff;
+  margin: 25px;
+}
+
+.container-agendamento {
+  background-color: #121212;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 25px;
+  border: 1px solid #838282;
+}
+
+.cabecalho-calendario {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.cabecalho-calendario button {
+  border-radius: 50%;
+  padding: 10px;
+  border: none;
+  background-color: #121212;
+  color: #d2d451;
+  border: 1px solid #fbff00;
+  cursor: pointer;
+}
+
+.cabecalho-calendario button:hover {
+  background-color: #d1d413;
+  color: #12121b;
+}
+
+.cabecalho-calendario #mesAnterior {
+  transform: scaleX(-1);
+}
+
+.grade-calendario {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  text-align: center;
+  margin: 20px;
+}
+
+#containerDias button {
+  background-color: #121212;
+  color: #ffffff;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#containerDias button:hover {
+  background-color: #d1d413;
+  color: #121212;
+}
+
+.legenda {
+  display: flex;
+  gap: 30px;
+  margin: 10px;
+}
+
+.ponto {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.selecionado {
+  background-color: #e0dd00;
+}
+
+.lotado {
+  background-color: #e54e4e;
+}
+
+.disponivel {
+  background-color: #438e5d;
+}
+
+.card-horarios {
+  color: #ffffff;
+  background-color: #121212;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 25px;
+  border: 1px solid #838282;
+}
+
+#gradeHorarios {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 10px;
+}
+#gradeHorarios button {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: #333;
+  color: #ffffff;
+  border: 1px solid #838282;
+  cursor: pointer;
+}
+
+.card-horarios p {
+  color: #838282;
+}
+
+.escolher-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px;
+  margin: 20px;
+  color: #838282;
+}
+.escolher-data img {
+  width: 50px;
+}
+
+.header-agenda {
+  color: #ffffff;
+  background-color: #121212;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 25px;
+  border: 1px solid #838282;
+}
+
+.header-agenda .escolhido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px;
+  margin: 20px;
+  color: #838282;
+}
+
+.btn-excluir {
+  background-color: #222;
+  color: #aaa; 
+  border: 1px solid #444;
+  padding: 6px 12px;
+  border-radius: 20px; 
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.btn-excluir:hover {
+  border-color: #ffd700; 
+  color: #ffd700;
+}
+
+.escolhido img {
+  width: 50px;
+}
+
+.agendamento {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.agendamento span {
+  border: 1px solid #838282;
+  padding: 10px;
+  border-radius: 50px;
+  background-color: #1b1a22;
+  color: #d1d413;
+}
+
+footer p {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  padding: 25px;
+  color: #838282;
+}
+
+.confirmar-agendamento {
+  display: none;
+  background-color: #121212;
+  color: #ffffff;
+  padding: 20px;
+  max-width: 1000px;
+  border-radius: 8px;
+  margin: 25px;
+  border: 1px solid #838282;
+}
+
+.titulo h2 {
+  color: #ffffff;
+  margin-bottom: 5px;
+  font-size: 1.5rem;
+}
+
+.confirmacao {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.caixa,
+.tel,
+.selecao {
+  display: flex;
+  flex-direction: column;
+}
+
+.selecao {
+  grid-column: span 2;
+}
+
+/* Labels */
+label {
+  font-size: 0.75rem;
+  color: #888;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Inputs e Select */
+input,
+select {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 15px;
+  color: white;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #e2b36e;
+}
+
+/* Área dos Botões */
+.btn {
+  grid-column: span 2;
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Botão Confirmar (Dourado e Grande) */
+#confirmar {
+  background-color: #cea35e;
+  color: #121212;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  font-weight: bold;
+  flex-grow: 1; /* Faz ele ocupar o máximo de espaço */
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#confirmar:hover {
+  background-color: #b58d4f;
+}
+
+/* Botão Voltar (Escuro e Pequeno) */
+#voltar {
+  background-color: #1e1e1e;
+  color: #888;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 15px 30px;
+  cursor: pointer;
+}
